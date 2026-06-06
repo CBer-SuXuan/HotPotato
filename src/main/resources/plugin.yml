@@ -1,0 +1,23 @@
+name: HotPotato
+version: '${version}'
+
+main: me.suxuan.hotpotato.HotPotato
+description: 烫手山芋小游戏
+authors:
+  - SuXuan_Dev
+api-version: '1.21.11'
+load: POSTWORLD
+depend:
+  - SlimeArenaAPI
+softdepend:
+  - PlaceholderAPI
+commands:
+  hp:
+    description: HotPotato 主命令
+    usage: /hp <join|forcestart|leave|stop|reload|status>
+    aliases:
+      - hotpotato
+permissions:
+  hotpotato.admin:
+    description: 允许管理 HotPotato 对局
+    default: op

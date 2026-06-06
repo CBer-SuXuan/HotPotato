@@ -1,0 +1,10 @@
+target/
+server/
+build.xml
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+.cleanup-backup/
+*.log

@@ -1,0 +1,32 @@
+queue-template-world: queue
+min-players: 2
+max-players: 20
+long-countdown-seconds: 60
+quick-countdown-seconds: 10
+quick-countdown-percent: 80
+
+queue-spawn:
+  x: 8.5
+  y: -60
+  z: 8.5
+  yaw: 0.0
+  pitch: 14.0
+
+potato:
+  default-fuse-seconds: 20
+  min-fuse-seconds: 8
+  fuse-decrease-per-elimination: 1
+  transfer-cooldown-ticks: 20
+  holder-speed-amplifier: 1
+  give-holder-item: true
+  round-delay-seconds: 3
+
+score:
+  eliminate-holder: 10
+  transfer: 2
+  survival:
+    survival-each-seconds: 30
+    survival-points: 5
+    survival-max-points: 50
+  win: 30
+  alive-at-end: 10
